@@ -1,0 +1,12 @@
+mi-proyecto/
+│
+├── index.html          ← Página de inicio
+├── nosotros.html       ← Página “Nosotros”
+├── contacto.html       ← Página de contacto
+├── logo.png            ← Logo del colegio
+│
+├── css/
+│    └── estilos.css    ← Estilos globales opcionales
+│
+└── assets/
+     └── fondo.jpg      ← Imagen de portada o ilustraciones

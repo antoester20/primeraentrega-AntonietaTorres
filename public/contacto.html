@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Colegio Wanelen We</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/logo.png" type="image/png">
+</head>
+<body class="bg-gray-100 font-['Roboto']">
+
+  <header class="bg-blue-800 shadow-md">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between py-4 px-4">
+      <img src="img/logo.png" alt="Logo Colegio Wanelen We" class="h-20 mx-auto md:mx-0 mb-4 md:mb-0">
+      <nav class="flex flex-wrap justify-center space-x-4 md:space-x-6 text-white font-semibold text-lg">
+        <a href="index.html" class="hover:text-orange-400">Inicio</a>
+        <a href="nosotros.html" class="hover:text-orange-400">Nosotros</a>
+        <a href="blog.html" class="hover:text-orange-400">Blog</a>
+        <a href="contacto.html" class="hover:text-orange-400">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto p-8">
+    <h1 class="text-5xl font-bold text-center text-gray-800 mb-12">Ponte en Contacto</h1>
+    <div class="bg-white p-8 rounded-lg shadow-md">
+      <form action="#" method="POST" class="space-y-6">
+        <div>
+          <label for="nombre" class="block text-lg font-medium text-gray-700">Nombre Completo</label>
+          <input type="text" id="nombre" name="nombre" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3">
+        </div>
+        <div>
+          <label for="email" class="block text-lg font-medium text-gray-700">Correo Electrónico</label>
+          <input type="email" id="email" name="email" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3">
+        </div>
+        <div>
+          <label for="mensaje" class="block text-lg font-medium text-gray-700">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3"></textarea>
+        </div>
+        <div>
+          <button type="submit" class="w-full bg-blue-800 text-white font-semibold px-4 py-3 rounded-md hover:bg-orange-500">
+            Enviar Mensaje
+          </button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+    <div class="max-w-6xl mx-auto">
+      <p>&copy; 2025 Colegio Wanelen We. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>

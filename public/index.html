@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio - Colegio Wanelen We</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <style>
+    .hero-bg {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/portada-inicio.png');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 font-['Roboto']">
+
+  <header class="bg-blue-800 shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between py-4 px-4">
+      <img src="img/logo.png" alt="Logo Colegio Wanelen We" class="h-20 mx-auto md:mx-0 mb-4 md:mb-0">
+      <nav class="flex flex-wrap justify-center space-x-4 md:space-x-6 text-white font-semibold text-lg">
+        <a href="index.html" class="hover:text-orange-400">Inicio</a>
+        <a href="nosotros.html" class="hover:text-orange-400">Nosotros</a>
+        <a href="blog.html" class="hover:text-orange-400">Blog</a>
+        <a href="contacto.html" class="hover:text-orange-400">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-bg text-white py-32 md:py-48">
+      <div class="max-w-6xl mx-auto text-center px-4">
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight">Colegio Wanelen We</h1>
+        <p class="mt-4 text-lg md:text-2xl">Formando líderes del mañana con raíces en nuestra cultura.</p>
+        <a href="contacto.html" class="mt-8 inline-block bg-orange-500 text-white font-bold px-8 py-3 rounded-full text-lg hover:bg-orange-600">Contáctanos</a>
+      </div>
+    </section>
+
+    <section class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8 text-center">
+        <div class="bg-gray-50 p-8 rounded-lg shadow-xl">
+          <h3 class="text-2xl font-bold text-blue-800 mb-3">Nuestra Misión</h3>
+          <p class="text-gray-600 mb-4">Descubre la historia y los valores que nos inspiran.</p>
+          <a href="nosotros.html" class="font-bold text-orange-500 hover:text-orange-600">Conoce más &rarr;</a>
+        </div>
+        <div class="bg-gray-50 p-8 rounded-lg shadow-xl">
+          <h3 class="text-2xl font-bold text-blue-800 mb-3">Últimas Noticias</h3>
+          <p class="text-gray-600 mb-4">Mantente al día con los últimos eventos y actividades.</p>
+          <a href="blog.html" class="font-bold text-orange-500 hover:text-orange-600">Visita el Blog &rarr;</a>
+        </div>
+        <div class="bg-gray-50 p-8 rounded-lg shadow-xl">
+          <h3 class="text-2xl font-bold text-blue-800 mb-3">Proceso de Admisión</h3>
+          <p class="text-gray-600 mb-4">¿Interesado en ser parte de nuestra familia? Infórmate.</p>
+          <a href="contacto.html" class="font-bold text-orange-500 hover:text-orange-600">Infórmate aquí &rarr;</a>
+        </div>
+      </div>
+    </section>
+    
+    <section class="py-16 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">Novedades de Nuestro Colegio</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col md:flex-row items-center">
+                    <img src="img/wetripantu.jpg" alt="Celebración del We Tripantu" class="w-full md:w-1/3 h-48 md:h-64 object-cover"> <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Celebrando Juntos el We Tripantu</h3>
+                        <p class="text-gray-600 mb-4">Una jornada para recordar y honrar nuestras raíces.</p>
+                        <a href="articulo-1.html" class="font-bold text-blue-800 hover:text-orange-500">Leer más...</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col md:flex-row items-center">
+                    <img src="img/tia-claudia.jpg" alt="Retrato de la Tía Claudia" class="w-full md:w-1-3 h-48 md:h-64 object-cover"> <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">20 Años de Historias: Tía Claudia</h3>
+                        <p class="text-gray-600 mb-4">Conversamos con la tía Claudia Álvarez sobre sus recuerdos.</p>
+                        <a href="articulo-2.html" class="font-bold text-blue-800 hover:text-orange-500">Leer más...</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+  <footer class="bg-gray-800 text-white text-center p-6">
+    <div class="max-w-6xl mx-auto">
+      <p>&copy; 2025 Colegio Wanelen We. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>

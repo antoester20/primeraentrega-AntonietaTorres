@@ -1,0 +1,15 @@
+{
+  "name": "pagina-wanelen-we",
+  "version": "1.0.0",
+  "description": "Proyecto web para el Colegio Wanelen We",
+  "main": "index.js",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./css/estilos.css",
+    "watch": "tailwindcss -i ./src/input.css -o ./css/estilos.css --watch"
+  },
+  "author": "Tu Nombre Aquí",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}
